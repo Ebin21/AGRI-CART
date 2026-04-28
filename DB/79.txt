@@ -1,0 +1,6 @@
+Executed SQL Statement : update `ac`.`user` set `id` = '' , `uname` = ''
+	where
+	`id` = '1';
+ 
+Error Number : 1366 
+Error Message: Incorrect integer value: '' for column 'id' at row 1 

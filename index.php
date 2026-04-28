@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Agricart </title>
+
+<!--[if lt IE 9]>
+  <script src="https://oss.maxcdn.com/libs/php5shiv/3.7.0/php5shiv.js"></script>
+<![endif]-->
+</head>
+<body>
+	<?php include_once 'header.php';?>
+	<!-- welcome -->
+	<div class="welcome">
+		<div class="container">
+			<div class="agileits-heading">
+				<h2>Welcome</h2>
+			</div>
+				<div class="bs-example bs-example-tabs welcome-tabs" role="tabpanel" data-example-id="togglable-tabs">
+					<ul id="myTab" class="nav nav-tabs" role="tablist">
+						<li role="presentation" class="active"><a href="#home" id="home-tab" role="tab" data-toggle="tab" aria-controls="home" aria-expanded="true">01</a></li>
+						<li role="presentation" class=""><a href="#Feature1" role="tab" id="Feature1-tab" data-toggle="tab" aria-controls="Feature1" aria-expanded="false">02</a></li>
+						<li role="presentation" class=""><a href="#Feature2" role="tab" id="Feature2-tab" data-toggle="tab" aria-controls="Feature2" aria-expanded="false">03</a></li>
+						<li role="presentation" class=""><a href="#Feature3" role="tab" id="Feature3-tab" data-toggle="tab" aria-controls="Feature3" aria-expanded="false">04</a></li>
+					</ul>
+					<div id="myTabContent" class="tab-content">
+						<div role="tabpanel" class="tab-pane fade active in" id="home" aria-labelledby="home-tab">
+						<div class="w3agile_tabs">
+								<div class="col-md-5 w3agile_tab_right w3agile_tab_right2">
+									<img src="images/7.jpg" alt=" " class="img-responsive" />
+								</div>
+								<div class="col-md-7 w3agile_tab_left">
+									<h4>pulvinar vitae sem sit</h4>
+									<p> Cras consectetur tempus lectus id accumsan. Vivamus gravida justo mattis ex pretium, eu sollicitudin tortor ullamcorper. Quisque vitae diam molestie, tincidunt velit vitae, viverra nisl. Mauris ultrices commodo imperdiet. In urna odio, semper nec est non, pulvinar molestie quam. Etiam egestas varius nunc et rutrum. Curabitur tempor lacinia pharetra. Ut laoreet urna sed risus consequat laoreet. In volutpat sollicitudin volutpat.eget auctor eros 
+										ultrices. Vestibulum non erat ut odio euismod accumsan. 
+										Phasellus libero tellus, pulvinar vitae sem sit amet, 
+										faucibus consectetur neque.</p>
+									
+								</div>
+								<div class="clearfix"> </div>
+							</div>
+						</div>
+						<div role="tabpanel" class="tab-pane fade" id="Feature1" aria-labelledby="Feature1-tab">
+							<div class="w3agile_tabs">
+								<div class="col-md-7 w3agile_tab_left">
+									<h4>suscipit sapien nec </h4>
+									<p> Cras consectetur tempus lectus id accumsan. Vivamus gravida justo mattis ex pretium, eu sollicitudin tortor ullamcorper. Quisque vitae diam molestie, tincidunt velit vitae, viverra nisl. Mauris ultrices commodo imperdiet. In urna odio, semper nec est non, pulvinar molestie quam. Etiam egestas varius nunc et rutrum. Curabitur tempor lacinia pharetra. Ut laoreet urna sed risus consequat laoreet. In volutpat sollicitudin volutpat. eget auctor eros 
+										ultrices. Vestibulum non erat ut odio euismod accumsan. 
+										Phasellus libero tellus, pulvinar vitae sem sit amet, 
+										faucibus consectetur neque.</p>
+								</div>
+								<div class="col-md-5 w3agile_tab_right w3agile_tab_right1">
+									<img src="images/6.jpg" alt=" " class="img-responsive" />
+								</div>
+								<div class="clearfix"> </div>
+							</div>
+						</div>
+						<div role="tabpanel" class="tab-pane fade" id="Feature2" aria-labelledby="Feature2-tab">
+							<div class="w3agile_tabs">
+								<div class="col-md-5 w3agile_tab_right w3agile_tab_right2">
+									<img src="images/5.jpg" alt=" " class="img-responsive" />
+								</div>
+								<div class="col-md-7 w3agile_tab_left">
+									<h4>gravida eget auctor </h4>
+									<p> Cras consectetur tempus lectus id accumsan. Vivamus gravida justo mattis ex pretium, eu sollicitudin tortor ullamcorper. Quisque vitae diam molestie, tincidunt velit vitae, viverra nisl. Mauris ultrices commodo imperdiet. In urna odio, semper nec est non, pulvinar molestie quam. Etiam egestas varius nunc et rutrum. Curabitur tempor lacinia pharetra. Ut laoreet urna sed risus consequat laoreet. In volutpat sollicitudin volutpat. eget auctor eros 
+										ultrices. Vestibulum non erat ut odio euismod accumsan. 
+										Phasellus libero tellus, pulvinar vitae sem sit amet, 
+										faucibus consectetur neque.</p>
+									
+								</div>
+								<div class="clearfix"> </div>
+							</div>
+						</div>
+						<div role="tabpanel" class="tab-pane fade" id="Feature3" aria-labelledby="Feature3-tab"><div class="w3agile_tabs">
+								<div class="col-md-7 w3agile_tab_left">
+									<h4>faucibus consectetur </h4>
+									<p> Cras consectetur tempus lectus id accumsan. Vivamus gravida justo mattis ex pretium, eu sollicitudin tortor ullamcorper. Quisque vitae diam molestie, tincidunt velit vitae, viverra nisl. Mauris ultrices commodo imperdiet. In urna odio, semper nec est non, pulvinar molestie quam. Etiam egestas varius nunc et rutrum. Curabitur tempor lacinia pharetra. Ut laoreet urna sed risus consequat laoreet. In volutpat sollicitudin volutpat. eget auctor eros 
+										ultrices. Vestibulum non erat ut odio euismod accumsan. 
+										Phasellus libero tellus, pulvinar vitae sem sit amet, 
+										faucibus consectetur neque.</p>
+									
+								</div>
+								<div class="col-md-5 w3agile_tab_right w3agile_tab_right1">
+									<img src="images/4.jpg" alt=" " class="img-responsive" />
+								</div>
+								<div class="clearfix"> </div>
+							</div>
+						</div>
+					</div>
+				</div>
+		</div>
+	</div>
+	<!-- //welcome-->
+	<!-- welcome-bottom -->
+	<div class="welcome-bottom">
+		<div class="col-md-6 agile_banner_bottom1_right">
+			<h3>occaecat cupidatat non proident, sunt in culpa qui officia</h3>
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque sed ligula id felis porta laoreet. Nullam ut lacus dui. Pellentesque venenatis id justo nec rhoncus. Curabitur consectetur condimentum nibh, eu ornare odio imperdiet eu. Vivamus non interdum tortor. In vulputate vulputate tellus, sit amet varius dui vulputate ac. <span>Duis sed arcu vitae ex pretium ultricies vel eget metus. Pellentesque in dapibus neque. Aliquam sed tincidunt sapien, sed accumsan arcu.</span></p>
+			<div class="details">
+				<a href="single.php">Read More</a>
+			</div>
+		</div>
+		<div class="col-md-6 agile_banner_bottom1_left">
+			
+		</div>
+		<div class="clearfix"> </div>
+	</div>
+	<!-- welcome-bottom -->
+	<!-- services -->
+	<div class="services">
+		<div class="container">
+			<div class="agileits-heading">
+				<h3>Services</h3>
+			</div>
+			<div class="agileinfo-services-grids">
+				<div class="services-grids">
+					<div class="col-md-6 services-grid">
+							<div class="services-grid-left">
+								<h4>provide loan</h4>
+								<p>provide loan for user to buy a product</p>
+							</div>
+							<div class="services-grid-right">
+								<i class="fa fa-user" aria-hidden="true"></i>
+							</div>
+							<div class="clearfix"> </div>
+					</div>
+					<div class="col-md-6 services-grid">
+							<div class="services-grid-right aliquam">
+								<i class="fa fa-cog" aria-hidden="true"></i>
+							</div>
+							<div class="services-grid-left non">
+								<h4>buy quality product</h4>
+								<p>buy quality product for user with verified company with lowcost </p>
+							</div>
+							<div class="clearfix"> </div>
+					</div>
+					<div class="clearfix"> </div>
+				</div>		
+				<div class="services-grids w3layouts-agileinfo">
+					<div class="col-md-6 services-grid">
+							<div class="services-grid-left">
+								<h4>chat</h4>
+								<p>The represntative chat with user for buy product and user return any complaint about product to representative</p>
+							</div>
+							<div class="services-grid-right">
+								<i class="fa fa-thumbs-up" aria-hidden="true"></i>
+							</div>
+							<div class="clearfix"> </div>
+						</div>
+					<div class="col-md-6 services-grid">
+							<div class="services-grid-right aliquam">
+								<i class="fa fa-anchor" aria-hidden="true"></i>
+							</div>
+							<div class="services-grid-left non">
+								<h4>sell </h4>
+								<p>sell users product with various company</p>
+							</div>
+							<div class="clearfix"> </div>
+					</div>
+					<div class="clearfix"> </div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //services -->
+	<!-- testimonial -->
+	<div class="jarallax testimonial">
+		<div class="testimonial-dot">
+			<div class="container">
+				<div class="agileits-heading wthree-testimonial">
+					<h3>developers</h3>
+				</div>
+				<div class="w3-agile-testimonial">
+					<div class="slider">
+						<div class="callbacks_container">
+							<ul class="rslides callbacks callbacks1" id="slider3">
+								<li>
+									<div class="testimonial-img">
+										<img src="images/9.jpg" alt="" />
+									</div>
+									<div class="testimonial-img-info">
+										<p>Nunc interdum elit nec sapien vehicula, ut blandit nulla ultrices. Sed ullamcorper metus eget efficitur rutrum. Aliquam a nunc odio. Aenean fermentum finibus efficitur.</p>
+										<h5>MANEETH MANOJ</h5>
+										<h6>ADMIN</h6>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-img">
+										<img src="images/10.jpg" alt="" />
+									</div>
+									<div class="testimonial-img-info">
+										<p>Morbi est est, mollis id diam a, pellentesque dignissim lorem. Sed malesuada sed lacus sit amet vestibulum. Sed nibh purus, egestas eu orci vel, mollis interdum orci.</p>
+										<h5>EBIN ALEX</h5>
+										<h6>ADMIN</h6>
+									</div>
+								</li>
+								<li>
+									<div class="testimonial-img">
+										<img src="images/11.jpg" alt="" />
+									</div>
+									<div class="testimonial-img-info">
+										<p>Proin blandit rhoncus metus porta tristique. Praesent suscipit in erat a tempor. Nullam tempor lectus ex, a auctor orci ultricies ac. Mauris sapien neque, condimentum sit</p>
+										<h5>IRFANUL HAQ</h5>
+										<h6>ADMIN</h6>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="clearfix"> </div>
+						<script>
+									// You can also use "$(window).load(function() {"
+									$(function () {
+									  // Slideshow 4
+									  $("#slider3").responsiveSlides({
+										auto: true,
+										pager:false,
+										nav:false,
+										speed: 500,
+										namespace: "callbacks",
+										before: function () {
+										  $('.events').append("<li>before event fired.</li>");
+										},
+										after: function () {
+										  $('.events').append("<li>after event fired.</li>");
+										}
+									  });
+								
+									});
+						</script>
+						<!--banner Slider starts Here-->
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //testimonial -->
+	<!-- newsletter -->
+	<div class="newsletter">
+		<div class="container">
+			<div class="agileits-heading">
+				<h3>Subscribe</h3>
+			</div>
+		</div>
+		<div class="w3-agileits-newsletter">
+			<div class="subscribe-grid">
+				<form action="#" method="post">
+					<input type="email" placeholder="Subscribe" name="Subscribe" required="">
+					<button class="btn1"><i class="fa fa-paper-plane-o" aria-hidden="true"></i></button>
+				</form>
+				<h5>or</h5>
+				<div class="agileinfo-social-grids">
+					<ul>
+						<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+						<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+						<li><a href="#"><i class="fa fa-rss"></i></a></li>
+						<li><a href="#"><i class="fa fa-vk"></i></a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //newsletter -->
+	<!-- footer -->
+	<div class="footer">
+		<div class="footer-top">
+			<div class="container">
+				<div class="footer-grids">
+					<div class="col-md-3 footer-grid">
+						<div class="footer-logo">
+							<h4><a href="index.php">agri<span>cart</span></a></h4>
+							<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam eget egestas erat. In hac habitasse platea dictumst.</p>
+						</div>
+					</div>
+					<div class="col-md-3 footer-grid">
+						<h3>Navigation</h3>
+						<ul>
+							<li> <a href="about.php">About</a> </li>
+							<li> <a href="gallery.php">Gallery</a> </li>
+							<li> <a href="icons.php">Icons</a> </li>
+							<li> <a href="codes.php">Short Codes</a> </li>
+							<li> <a href="contact.php">Contact</a> </li>
+						</ul>
+					</div>
+					<div class="col-md-3 footer-list">
+						<h3>Latest Posts</h3>
+						<ul>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Vestibulum ante ipsum</li>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Phasellus at eros</li>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Mauris eleifend aliquet</li>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Aliquam vitae tristique</li>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Pellentesque lobortis</li>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Class aptent taciti</li>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Mauris eleifend aliquet</li>
+							<li><i class="fa fa-arrow-right" aria-hidden="true"></i> Aliquam vitae tristique</li>
+						</ul>
+					</div>
+					<div class="col-md-3 agile-footer-grid">
+						<h3>Twitter Posts</h3>
+						<ul class="w3agile_footer_grid_list">
+							<li>Ut aut reiciendis voluptatibus <a href="#">http://example.com</a> alias, ut aut.
+								<span><i class="fa fa-twitter" aria-hidden="true"></i> 02 days ago</span></li>
+							<li>Itaque earum rerum hic tenetur a sapiente <a href="#">http://example.com</a> ut aut.
+							<span><i class="fa fa-twitter" aria-hidden="true"></i> 03 days ago</span></li>
+						</ul>
+					</div>
+					<div class="clearfix"> </div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //footer -->
+	<!-- copyright -->
+	<div class="copyright">
+		<div class="container">
+			<p>© 2017 Agri-cart. All rights reserved | Design by <a href="http://w3layouts.com">W3layouts</a></p>
+		</div>
+	</div>
+	<!-- //copyright -->
+	<script src="js/jarallax.js"></script>
+	<script src="js/SmoothScroll.min.js"></script>
+	<script type="text/javascript">
+		/* init Jarallax */
+		$('.jarallax').jarallax({
+			speed: 0.5,
+			imgWidth: 1366,
+			imgHeight: 768
+		})
+	</script>
+	<script type="text/javascript" src="js/move-top.js"></script>
+	<script type="text/javascript" src="js/easing.js"></script>
+	<!-- here stars scrolling icon -->
+	<script type="text/javascript">
+		$(document).ready(function() {
+			/*
+				var defaults = {
+				containerID: 'toTop', // fading element id
+				containerHoverID: 'toTopHover', // fading element hover id
+				scrollSpeed: 1200,
+				easingType: 'linear' 
+				};
+			*/
+								
+			$().UItoTop({ easingType: 'easeOutQuart' });
+								
+			});
+	</script>
+	<!-- //here ends scrolling icon -->
+	
+</body>	
+</html>
